@@ -131,14 +131,6 @@ This project is suitable for:
 
 ---
 
-## Author
-
-Guru Vishal  
-B.E. Computer Science Engineering  
-Blockchain and Cybersecurity Enthusiast
-
----
-
 ## License
 
 This project is licensed under the MIT License.
